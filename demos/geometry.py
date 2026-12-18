@@ -3,8 +3,8 @@ between two tractor photos. Compares the from-scratch 8-point + RANSAC
 implementation against cv2.findFundamentalMat as a sanity check.
 
 Run from project root:
-    python3 demo_geometry.py
-    python3 demo_geometry.py --img1 samples/0002.jpg --img2 samples/0003.jpg
+    python3 -m demos.geometry
+    python3 -m demos.geometry --img1 samples/0002.jpg --img2 samples/0003.jpg
 """
 
 from __future__ import annotations

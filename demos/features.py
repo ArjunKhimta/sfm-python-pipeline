@@ -1,8 +1,8 @@
 """Step 1 demo: detect SIFT features in two tractor photos and visualize matches.
 
 Run from project root:
-    python3 demo_features.py
-    python3 demo_features.py --img1 samples/0002.jpg --img2 samples/0003.jpg
+    python3 -m demos.features
+    python3 -m demos.features --img1 samples/0002.jpg --img2 samples/0003.jpg
 """
 
 from __future__ import annotations

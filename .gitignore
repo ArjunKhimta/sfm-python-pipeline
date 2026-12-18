@@ -1,6 +1,4 @@
 .DS_Store
-.claude/
-CLAUDE.local.md
 output/
 colmap_output/
 *.ply
@@ -13,3 +11,5 @@ venv/
 .venv/
 weights/
 f.py
+
+workspace/

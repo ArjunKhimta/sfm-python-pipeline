@@ -196,7 +196,7 @@ def ransac_fundamental(pts1: np.ndarray,
 # Two paths exist below:
 #
 #   essential_from_fundamental(F, K1, K2)
-#     Used in demo_geometry.py to *compare* our from-scratch 8-point F to
+#     Used in demos/geometry.py to *compare* our from-scratch 8-point F to
 #     OpenCV's. Going F -> E is algebraically over-parameterized (F has 7
 #     DoF, E has 5) so the resulting E carries extra noise and triangulated
 #     points end up with ~5-10px reprojection error. Fine for showing the

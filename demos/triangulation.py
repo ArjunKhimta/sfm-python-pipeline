@@ -6,8 +6,8 @@ Pipeline:
   sample colors from img1 → write PLY.
 
 Run from project root:
-    python3 demo_triangulation.py
-    python3 demo_triangulation.py --img1 samples/0002.jpg --img2 samples/0003.jpg
+    python3 -m demos.triangulation
+    python3 -m demos.triangulation --img1 samples/0002.jpg --img2 samples/0003.jpg
 
 Open the result:
     open output/pair_cloud.ply           # uses MeshLab if installed
@@ -63,7 +63,7 @@ def main() -> None:
     # We use cv2.findEssentialMat here (not our F → E path) because going
     # through F is over-parameterized and triangulation accuracy degrades.
     # See the long comment in sfm/geometry.py. The from-scratch 8-point
-    # implementation is showcased in demo_geometry.py instead.
+    # implementation is showcased in demos/geometry.py instead.
     K = estimate_intrinsics(img1.shape)
     print(f"Fitting E via cv2.findEssentialMat (5-point + RANSAC, "
           f"threshold={args.ransac_thresh})...")
